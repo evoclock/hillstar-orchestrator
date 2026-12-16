@@ -509,4 +509,4 @@ See coverage.md for test coverage details.
 
 ---
 
-*Version: 1.2.2 · Last updated: 2026-11-19*
+*Version: 1.2.2 · Last updated: 2026-12-16*

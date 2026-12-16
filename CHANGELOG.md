@@ -2,15 +2,25 @@
 
 All notable changes to Hillstar are documented in this file.
 
-## 1.2.2 (2026-11-19)
+## 1.2.2 (2026-12-16)
 
 ### Fixed
 
 - Kill the whole script process group on timeout; `timeout_grace` defaults to 10 seconds before SIGKILL. Previously grandchildren such as blastn were orphaned.
+- `hillstar --version` now reports the version from the installed distribution metadata (#24).
 
 ### Added
 
 - Regression tests for background grandchildren and SIGKILL escalation.
+
+### Changed
+
+- Licence header check accepts the project handle attribution `SPDX-FileCopyrightText: 2026 evoclock` alongside the existing copyright line, and the SPDX header convention is restored in the affected files (6f968be, 844a2e7).
+
+### Documentation
+
+- README: centred header logo (#19), Zenodo DOI badge and citation pointed at the current record family (#20), PyPI badge URL cache-busted (#21) and logo asset updated (#22).
+- Documentation footers updated to the 1.2.2 release date.
 
 ## 1.2.1 (2026-09-20)
 

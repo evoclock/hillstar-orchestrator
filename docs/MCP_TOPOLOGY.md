@@ -35,4 +35,4 @@ If you see two different sets of MCP servers, it is usually because of global us
 
 ---
 
-*Version: 1.2.2 · Last updated: 2026-11-19*
+*Version: 1.2.2 · Last updated: 2026-12-16*
