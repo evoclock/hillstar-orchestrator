@@ -568,4 +568,4 @@ See PROVIDER_MODEL_REFERENCE.md for provider-specific details and capabilities.
 
 ---
 
-*Version: 1.2.2 · Last updated: 2026-11-19*
+*Version: 1.2.2 · Last updated: 2026-12-16*

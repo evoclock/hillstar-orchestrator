@@ -288,4 +288,4 @@ python -m pytest tests/test_e2e_haiku_synthesis.py -v
 
 ---
 
-*Version: 1.2.2 · Last updated: 2026-11-19*
+*Version: 1.2.2 · Last updated: 2026-12-16*
